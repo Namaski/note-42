@@ -1,0 +1,103 @@
+chapter 3
+file : ensemble de donnees numerique qui porte le meme nom
+directory : espace qui per;et de classer les fichiers
+unix directory tree : linux organise les fichiers avec une hierarchie des dossiers consultable avec la commande 'tree' tout en haut le / symbolise le dossier root, dossier ou le user est present consultable avec la command 'pwd'.
+root : designe le point de depart our le premier niveau d'arborescence d'un dossier il est en haut dans la hierarchie
+chapter 4
+close terminal : exit ou ctrl + D
+current directory : pwd
+display content of current working directory : ls
+clean terminal : clear or ctrl + L
+display help for a command : <command> --help ou mieux man <command>
+create a new directory : mkdir
+create a new file : touch
+open a file : nano or vim or vscode
+delete file or directory : rm ou rmdir ou rm -r pour les deux en meme tenmps
+
+TUTO NANO
+ctrl + g or f1 : help menu
+ctrl + x or f2 : close or exit (if the file is modified it ask you if you want to save puis entree )
+
+-> prioriser vscode avec la commande 'code'
+
+Unix acess right :
+- you have 3 differents types of permission read (r), write (w), execute (x)
+- you have 3 differents types of permission groups owner(u), group(g), everyone (o).
+
+Ainsi il est possible d'observer les autorisations pour chaque fichiers par exemple avec la commande 'ls -l' les autorisations vont s'afficher sous cette formes '-rwxr-xr--' le premier caractere represente le type de fichier puis par groupe de 3 les caracteres vont designer dans l'ordre les permissions pour le owner, le groupe et tout le monde, s'il y a un tiret au lieu de rwx ca signifie que les droits sont manquants.
+
+Chapter 5 :
+
+_DEF GIT
+systeme de controle de version qui permer de stocker du travail avec une trace dans l avancement du projet ou differentes version
+
+_Lexique 
+* Depot : un espace de stockage d'un projet qui contient les fichiers et l'historique des modifications. Un depot peut designer :
+	Un depot local correspond a un dossier avec le sous dossier cache .git qui gere l'historique de travail
+	Un depot distant qui correspond a l'espace en ligne ou est heberge le projet
+
+* Systeme de controle de version : Designe un outil ou logiciel aui permet de suivre, enregistrer et gere les modifications apporter a un projet le plus connue est git
+
+* Commits : version instane de travail
+
+_Utilite
+revenir en arriere en cas de bug, travailler en equipe et une tracabilite des modifications pour savoir qui a fait quoi
+
+Lors de la piscine ont utilise git avec un hebergeur de serveur externe qui est 'github', github nous fournit les cles ssh pour assurer l'acces a son projet.
+
+* cle SSH : une clef ssh est un ensemble de donnees cryptographique ( une clef public et une clef privee) qui permet de s'identifier a un serveur distant
+
+Pour generer une clef ssh il faut utiliser la command ssh-keygen
+
+the .git files hidden in your directory track your change, you can init a tracking repository locally by typing the command 'git init'. If you clone a project from a git publisher with the command 'git clone <ssh or https protocol>' you will also get a hidden file .git along with it.
+
+if you use the command 'git status' it will allows you to check the status of the tracked file they are either staged, untracked or changed.
+
+by using the command 'git add <filename>' you can stage an untracked file if you change the file afterward, the file status will be changed and you will have to redo 'git add' to stage it again.
+
+when changing a file git save its state locally everytime a change is made but you need to tag your change like a manual save in a game. wchen you save manually you keep the state of the game whereas if you only use autosave you last save will be crushed each time. so you have to use 'git commit' 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+test :					
+chapitre 3
+fichier, folder : un ensemble de donnes regroupe avec un nom
+dossier, directory : un espace permettant de stocket et classer les fichiers
+arborescence, directory tree : hierachisation et organisations des donnes au travers des dossiers
+dossier parent, root : le dossier de depart d'un projet, le dossier avec le niveau de hierarchisation le plus haut
+
+chapitre 4
+close terminal : ctrl D ou exit
+current directory : pwd
+display content of current working directory : ls 
+clean terminal : ctrl + L ou clear
+display help for a command : man ou --help
+create a new directory : mkdir
+create a new file : touch
+open a file : code vim ou nano
+delete file or directory : rm ou rmdir ou rm -r ou rm -d
+
+TUTO NANO
+f1 : help menu 
+ctrl + x ou f2 : close or exit (if the file is modified it ask you if you want to save puis entree )
+
+Unix acess right :
+
+les permissions sur unix sont organisees de cette maniere : il y a trois types d'entites qui ont des pernissions le owner, le groupe et tout le monde. ces entites ce voit attribuer trois types d'autorisations read (r), write(w) et execute (x).
+ils sont represente de cette facon :
+'-rwxr-xr--' 
+le premier caractere signifie le type de fichier puis par tranche de trois on retrouve les autorisations des entites dans l'ordre : owner, groupe et tout le monde.
